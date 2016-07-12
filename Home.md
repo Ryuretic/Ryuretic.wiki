@@ -1,5 +1,7 @@
 Welcome to the Ryuretic wiki!
 
+Ryuretic is a modular, programming framework for SDN application development. Ryuretic draws its inspiration from Pyretic, which already offers powerful, modular abstractions for network operators; however, Ryuretic also builds on Ryu's greater variety of packet match fields and its access to advanced OpenFlow protocols. This framework allows programmers to create new, extensible, and more powerful network applications at a much higher level of abstraction. As Pyretic does with POX, Ryuretic places an additional abstraction layer over the Ryu framework for network application development. Additionally, its abstractions allow researchers to target specific layers of the OSI model and install both proactive and reactive rule sets, without immersing themselves in the Ryu architecture. 
+
 # Welcome to the Ryuretic wiki!
 
 This page provides a brief tutorial for using the Ryuretic Platform. Also, see https://github.com/Ryuretic/RyureticLabs for additional examples for the Ryuretic framework. 
